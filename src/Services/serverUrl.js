@@ -1,0 +1,1 @@
+export const serverUrl = "https://projectfair-1-bxyg.onrender.com"
